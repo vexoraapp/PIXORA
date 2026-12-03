@@ -1,0 +1,7 @@
+{
+  "appId": "com.pixora.editor",
+  "appName": "PIXORA",
+  "webDir": "www",
+  "backgroundColor": "#101010",
+  "android": { "allowMixedContent": false }
+}
